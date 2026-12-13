@@ -1,0 +1,71 @@
+# Type Subtype Name Path Position Rotation Scale visible collidable
+
+# Building 01 - Trash Station
+model static Bin01 Bin/TestBin.gem 2.7 0 3.5 0 -3.141593 0 0.01 0.01 0.01 1 1
+model static Bin02 Bin/TestBin.gem 4.3 0 3.5 0 -3.141593 0 0.01 0.01 0.01 1 1
+model static BinFloor BinFloor/BinF.gem 3.5 0 3.5 0 -1.570796 0 0.01 0.01 -0.01 1 1
+
+# Building 02 - Flower Nursery
+model static FlowerNursery FlowerNursery/FlowerNursery.gem 4.5 0 -3.5 0 3.141593 0 0.01 0.01 0.01 1 1
+
+# Building 03 - SeaFood Shop
+model static SeaFoodFloor SeaFoodShop/SeaFoodF.gem -3.5 0 3.5 0 0 0 0.01 0.01 0.01 1 1
+model static SeaFoodRoof SeaFoodShop/SeaFoodR.gem -4.1 1.0 2.8 0 -1.570796 0 0.01 0.01 0.01 1 1
+
+# Basket Shelf 01
+model static Basket01 SeaFoodShop/SeaFoodBasket.gem -2.5 0.3 4.3 0 0 0 0.01 0.01 0.01 1 1
+model static Basket02 SeaFoodShop/SeaFoodBasket.gem -2.5 0.8 4.3 0 0 0 0.01 0.01 0.01 1 1
+model static Basket03 SeaFoodShop/SeaFoodBasket.gem -2.5 1.3 4.3 0 0 0 0.01 0.01 0.01 1 1
+
+# Basket Shelf 02
+model static Basket04 SeaFoodShop/SeaFoodBasket.gem -4.0 0.3 4.3 0 0 0 0.01 0.01 0.01 1 1
+model static Basket05 SeaFoodShop/SeaFoodBasket.gem -4.0 0.8 4.3 0 0 0 0.01 0.01 0.01 1 1
+model static Basket06 SeaFoodShop/SeaFoodBasket.gem -4.0 1.3 4.3 0 0 0 0.01 0.01 0.01 1 1
+
+# Basket Shelf 01 - Poles
+model static Pole01 SeaFoodShop/SeaFoodPole.gem -2.5 0 3.85 0 0 0 0.01 0.01 0.01 1 1
+model static Pole02 SeaFoodShop/SeaFoodPole.gem -2.9 0 4.55 0 0 0 0.01 0.01 0.01 1 1
+model static Pole03 SeaFoodShop/SeaFoodPole.gem -2.1 0 4.55 0 0 0 0.01 0.01 0.01 1 1
+
+# Basket Shelf 02 - Poles
+model static Pole04 SeaFoodShop/SeaFoodPole.gem -4.0 0 3.85 0 0 0 0.01 0.01 0.01 1 1
+model static Pole05 SeaFoodShop/SeaFoodPole.gem -4.4 0 4.55 0 0 0 0.01 0.01 0.01 1 1
+model static Pole06 SeaFoodShop/SeaFoodPole.gem -3.6 0 4.55 0 0 0 0.01 0.01 0.01 1 1
+
+# Roof - Long Poles
+model static Pole07 SeaFoodShop/SeaFoodPole.gem -4.5 0 2.0 0 0 0 0.01 0.0095 0.01 1 1
+model static Pole09 SeaFoodShop/SeaFoodPole.gem -4.5 0 3.6 0 0 0 0.01 0.0095 0.01 1 1
+
+# Roof - Short Poles
+model static Pole08 SeaFoodShop/SeaFoodPole.gem -3.9 0 2.0 0 0 0 0.01 0.0075 0.01 1 1
+model static Pole10 SeaFoodShop/SeaFoodPole.gem -3.9 0 3.6 0 0 0 0.01 0.0075 0.01 1 1
+
+# Building 04 - Coffee Shop
+model static CoffeeShop CoffeeShop/CoffeeShop.gem -3.5 0 -3.5 0 -3.141593 0 0.01 0.01 0.01 1 1
+
+# Central item spawn platform
+model static Platform Platform/Platform.gem 0.0 0.0 0.0 0.0 0.0 0.0 0.02 0.02 0.02 1 1
+
+# Flower Nursery - Tree Rewards
+model static Tree01 Trees/acacia.gem 4.5 0.3 -5.45 0 0 0 0.002 0.002 0.002 0 0
+model static Tree02 Trees/acacia.gem 4.5 0.3 -4.15 0 0 0 0.002 0.002 0.002 0 0
+model static Tree03 Trees/acacia.gem 4.5 0.3 -2.85 0 0 0 0.002 0.002 0.002 0 0
+model static Tree04 Trees/acacia.gem 4.5 0.3 -1.55 0 0 0 0.002 0.002 0.002 0 0
+
+# CoffeeShop Rewards
+model static CoffeeDeco CoffeeShop/CoffeeDeco.gem -2.43 1.35 -2.2 0 3.141593 0 0.01 0.01 0.01 0 0
+model static CoffeeCup CoffeeShop/CoffeeCup.gem -3.8 2.3 -2.3 0 0 0 0.01 0.01 0.01 0 0
+model static CoffeeFont CoffeeShop/CoffeeFont.gem -2.44 2.3 -3 0 0 0 0.01 0.01 0.01 0 0
+model static CoffeePack CoffeeShop/CoffeePack.gem -4.5 1 -1.25 0 0 0 0.01 0.01 0.01 0 0
+
+# Trash Station Rewards
+model static TrashDeco01 Bin/TrashStaDeco01.gem 2.3 0.3 4.5 0 0 0 0.01 0.01 0.01 0 0
+model static TrashDeco02 Bin/TrashStaDeco02.gem 3.1 0.3  4.5 0 0 0 0.01 0.01 0.01 0 0
+model static TrashDeco03 Bin/TrashStaDeco01.gem 3.9 0.3  4.5 0 0 0 0.01 0.01 0.01 0 0
+model static TrashDeco04 Bin/TrashStaDeco02.gem 4.7 0.3  4.5 0 0 0 0.01 0.01 0.01 0 0
+
+# Seafood Shop Rewards
+model static SeaFoodDeco01 SeaFoodShop/SeaFoodDeco.gem -4.35 0.2 2.0 0 0 0 0.006 0.006 0.006 0 0
+model static SeaFoodDeco02 SeaFoodShop/SeaFoodDeco.gem -4.35 0.2 2.5 0 0 0 0.006 0.006 0.006 0 0
+model static SeaFoodDeco03 SeaFoodShop/SeaFoodDeco.gem -4.35 0.2 3 0 0 0 0.006 0.006 0.006 0 0
+model static SeaFoodDeco04 SeaFoodShop/SeaFoodDeco.gem -4.35 0.2 3.5 0 0 0 0.006 0.006 0.006 0 0

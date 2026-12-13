@@ -1,0 +1,52 @@
+
+cbuffer lightBuffer
+{
+    float3 lightDirection;
+    float3 lightColour;
+    float lightIntensity;
+}
+
+Texture2D tex : register(t0);
+Texture2D normalsTexture : register(t1);
+SamplerState samplerLinear : register(s0);
+
+struct PS_INPUT
+{
+    float4 Pos : SV_POSITION;
+    float3 Normal : NORMAL;
+    float4 Tangent : TANGENT;
+    float2 TexCoords : TEXCOORD;
+};
+
+float4 PS(PS_INPUT input) : SV_Target0
+{
+     float4 colour = tex.Sample(samplerLinear, input.TexCoords);
+
+     float3 normal = normalize(input.Normal);
+
+     float3 tangent = normalize(input.Tangent.xyz);
+
+     float3 binormal = normalize(cross(input.Normal, tangent));
+
+     float3x3 TBN = float3x3(tangent, binormal, normal);
+
+     binormal = input.Tangent.w * binormal;
+
+     float3 mapNormal = normalsTexture.Sample(
+     samplerLinear, input.TexCoords).xyz;
+
+     mapNormal = mapNormal * 2.0f - 1.0f;
+
+     float3 lightDir = normalize(- lightDirection);
+     float3 localLightDir = mul(lightDir, transpose(TBN));
+
+     float3 diffuse = (colour.rgb / 3.1415926f)
+        * lightColour
+        * lightIntensity
+        * max(dot(mapNormal, localLightDir), 0.0f);
+
+     
+     
+
+    return float4(diffuse, 1.0f);
+}
