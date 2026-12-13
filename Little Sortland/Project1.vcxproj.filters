@@ -136,5 +136,8 @@
     <Text Include="Shader\VertexShader.txt">
       <Filter>资源文件</Filter>
     </Text>
+    <Text Include="..\Resource\level.txt">
+      <Filter>资源文件</Filter>
+    </Text>
   </ItemGroup>
 </Project>
